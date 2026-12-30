@@ -23,7 +23,7 @@ dados.depoimentos = dados.depoimentos.filter(d => d.aprovado === true && (d.text
 const arquivos = [
   'site.css','site.js','marca.png','media/logo-simplicio.webp','media/Treino-EM.mp4','media/capa-corrida.webp',
   'media/treinador.webp','media/capa-musculacao.webp','media/corrida.webp',
-  'media/resultado.webp','media/resultado-v6.webp','media/antes-v6.webp','media/depois-v6.webp','media/treino-em-social.jpg','media/evolucao-1.webp','media/evolucao-2.webp','media/evolucao-3.webp','media/evolucao-4.webp','media/evolucao-5.webp','media/evolucao-6.webp','media/evolucao-7.webp',
+  'media/resultado.webp','media/resultado-v6.webp','media/antes-v6.webp','media/depois-v6.webp','media/treino-em-social.jpg','media/evolucao-personal.webp','media/evolucao-1.webp','media/evolucao-2.webp','media/evolucao-3.webp','media/evolucao-4.webp','media/evolucao-5.webp','media/evolucao-6.webp','media/evolucao-7.webp',
   ...fs.readdirSync(origem('fonts')).filter(f => /\.(woff|txt)$/i.test(f)).map(f => 'fonts/' + f)
 ];
 for (const d of dados.depoimentos) {
