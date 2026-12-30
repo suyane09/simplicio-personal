@@ -699,7 +699,7 @@ dialog::backdrop{background:#030303ec}
 #plans-title{font-size:clamp(3.2rem,8vw,6.7rem);line-height:1.02;margin:0 auto}
 #plans-title>span{margin-inline:auto}
 .plan-intro{text-align:center}
-@media(max-width:700px){.hero-content h1{font-size:min(11vw,3.6rem);max-width:none}}
+@media(max-width:700px){.hero-content h1{font-size:min(9vw,3rem);max-width:none}}
 .more-result{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem;align-items:center;margin-top:3rem}
 .more-result p{color:#c0c0c0;max-width:38ch}
 .wa-float{transition:opacity .2s,visibility .2s}
