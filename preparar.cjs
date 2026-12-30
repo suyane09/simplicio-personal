@@ -22,7 +22,7 @@ dados.dominio = base.href;
 dados.depoimentos = dados.depoimentos.filter(d => d.aprovado === true && (d.texto?.trim() || d.imagem));
 const arquivos = [
   'site.css','site.js','marca.png','media/logo-simplicio.webp','media/Treino-EM.mp4','media/capa-corrida.webp',
-  'media/treinador.webp','media/capa-musculacao.webp','media/corrida.webp',
+  'media/treinador-corrida.webp','media/capa-musculacao.webp','media/corrida.webp',
   'media/resultado.webp','media/resultado-v6.webp','media/antes-v6.webp','media/depois-v6.webp','media/treino-em-social.jpg','media/evolucao-personal.webp','media/evolucao-1.webp','media/evolucao-2.webp','media/evolucao-3.webp','media/evolucao-4.webp','media/evolucao-5.webp','media/evolucao-6.webp','media/evolucao-7.webp',
   ...fs.readdirSync(origem('fonts')).filter(f => /\.(woff|txt)$/i.test(f)).map(f => 'fonts/' + f)
 ];
@@ -44,7 +44,7 @@ const schema = {
       '@type':'Person', '@id':pessoa, url:base.href,
       alternateName:'@' + dados.instagram, jobTitle:'Personal trainer',
       brand:{'@type':'Brand',name:'Simplício Personal',logo:url('marca.png','media/logo-simplicio.webp')},
-      image:url('media/treinador.webp'), sameAs:[perfil],
+      image:url('media/treinador-corrida.webp'), sameAs:[perfil],
       knowsAbout:['Emagrecimento','Hipertrofia','Treino funcional','Preparação física para futebol']
     },
     ...dados.planos.map(p => ({
