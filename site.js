@@ -390,9 +390,9 @@
     if (dialog.id === 'ampliar') {
       const source = trigger.matches('.story-image') ? $('img',trigger) : null;
       const img = $('img', dialog);
-      img.width = source?.naturalWidth || (trigger.classList.contains('comparison-v6') ? 720 : 1124);
-      img.height = source?.naturalHeight || (trigger.classList.contains('comparison-v6') ? 1280 : 1405);
-      img.alt = source?.alt || 'Publicação original de antes e depois de uma aluna da Simplício Personal';
+      img.width = source?.naturalWidth || Number(trigger.dataset.w) || (trigger.classList.contains('comparison-v6') ? 720 : 1124);
+      img.height = source?.naturalHeight || Number(trigger.dataset.h) || (trigger.classList.contains('comparison-v6') ? 1280 : 1405);
+      img.alt = source?.alt || trigger.dataset.alt || 'Publicação original de antes e depois de uma aluna da Simplício Personal';
       img.src = source?.src || trigger.getAttribute('href') || 'media/resultado.webp';
     }
     dialog.showModal();

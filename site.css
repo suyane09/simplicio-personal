@@ -771,3 +771,11 @@ footer h2{margin:0 0 1rem;color:#ffffff;font:700 .95rem/1.4 DM,Arial,sans-serif}
   .foot-grid{grid-template-columns:1fr}
   .foot-nav ul{grid-template-columns:1fr 1fr}
 }
+/* Mais resultados */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:start;max-width:80rem;margin-top:3rem}
+.evo{position:relative;display:block;border-radius:.5rem;overflow:hidden;background:#080808}
+.evo img{width:100%;height:auto}
+.evo span{position:absolute;bottom:.6rem;left:4%;font:700 1.45rem/1.2 Oswald,Impact,sans-serif;text-transform:uppercase;text-shadow:0 1px 8px #000,0 0 3px #000;transform:skew(-10deg)}
+.evo span+span{left:54%;color:#ff4a52}
+@media(max-width:990px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.gallery{grid-template-columns:1fr;margin-top:2rem}}
