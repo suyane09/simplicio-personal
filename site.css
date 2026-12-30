@@ -727,7 +727,7 @@ dialog::backdrop{background:#030303ec}
 .billing input:after{content:"";position:absolute;width:1.3rem;height:1.3rem;top:.175rem;left:.175rem;border-radius:50%;background:#000000;transition:left .2s}
 .billing input:checked{background:#ffffff}
 .billing input:checked:after{left:1.525rem}
-@media(max-width:700px){#plans-title{font-size:27vw}#planos .card{width:100%;max-width:19.5rem;margin-inline:auto;padding:2.25rem 1.75rem .65rem}#planos .price{font-size:1.75rem}#planos .plan-top{padding-bottom:1.5rem}#planos .card ul{padding-block:1.5rem 2rem}}
+@media(max-width:860px){#plans-title{font-size:min(27vw,10rem)}}@media(max-width:700px){#planos .card{width:100%;max-width:19.5rem;margin-inline:auto;padding:2.25rem 1.75rem .65rem}#planos .price{font-size:1.75rem}#planos .plan-top{padding-bottom:1.5rem}#planos .card ul{padding-block:1.5rem 2rem}}
 
 /* Cabeçalho flutuante em vidro */
 :root{--gap:.7rem;--card-radius:1.35rem}
