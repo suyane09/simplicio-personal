@@ -785,3 +785,5 @@ footer h2{margin:0 0 1rem;color:#ffffff;font:700 .95rem/1.4 DM,Arial,sans-serif}
 .deck-count{font-variant-numeric:tabular-nums;min-width:3.5rem;text-align:center}
 @media(max-width:800px){.results .split{grid-template-columns:1fr;gap:2rem}}
 @media(max-width:800px){.results .results-copy{order:-1}}
+/* Botão flutuante: só a bolinha do WhatsApp */
+.wa-float{width:3.6rem;height:3.6rem;min-width:0;min-height:0;padding:0;gap:0;display:grid;place-items:center;border:0;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px #0008}
