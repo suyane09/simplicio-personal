@@ -422,3 +422,17 @@
   });
   document.querySelectorAll('.hero,.ribbon,.plans,.invitation,footer').forEach(el => watch.observe(el));
 })();
+
+// Carrossel de antes e depois: arrastar ou usar as setas.
+(() => {
+  const track = document.querySelector('.track');
+  if (!track) return;
+  const total = track.children.length;
+  const count = document.querySelector('.deck-count');
+  const step = () => track.children[1].offsetLeft - track.children[0].offsetLeft;
+  const index = () => Math.round(track.scrollLeft / step());
+  const go = delta => track.scrollTo({left: ((index() + delta + total) % total) * step(), behavior: 'smooth'});
+  document.querySelector('.deck-prev').addEventListener('click', () => go(-1));
+  document.querySelector('.deck-next').addEventListener('click', () => go(1));
+  track.addEventListener('scroll', () => { count.textContent = (index() + 1) + ' / ' + total; }, {passive: true});
+})();
