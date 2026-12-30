@@ -21,7 +21,7 @@ const perfil = 'https://www.instagram.com/' + dados.instagram + '/';
 dados.dominio = base.href;
 dados.depoimentos = dados.depoimentos.filter(d => d.aprovado === true && (d.texto?.trim() || d.imagem));
 const arquivos = [
-  'site.css','site.js','marca.svg','media/Treino-EM.mp4','media/capa-corrida.webp',
+  'site.css','site.js','marca.png','media/logo-simplicio.webp','media/Treino-EM.mp4','media/capa-corrida.webp',
   'media/treinador.webp','media/capa-musculacao.webp','media/corrida.webp',
   'media/resultado.webp','media/resultado-v6.webp','media/antes-v6.webp','media/depois-v6.webp','media/treino-em-social.jpg',
   ...fs.readdirSync(origem('fonts')).filter(f => /\.(woff|txt)$/i.test(f)).map(f => 'fonts/' + f)
@@ -43,7 +43,7 @@ const schema = {
     {
       '@type':'Person', '@id':pessoa, url:base.href,
       alternateName:'@' + dados.instagram, jobTitle:'Personal trainer',
-      brand:{'@type':'Brand',name:'Treino EM',logo:url('marca.svg')},
+      brand:{'@type':'Brand',name:'Simplício Personal',logo:url('marca.png','media/logo-simplicio.webp')},
       image:url('media/treinador.webp'), sameAs:[perfil],
       knowsAbout:['Emagrecimento','Hipertrofia','Treino funcional','Preparação física para futebol']
     },

@@ -1,4 +1,4 @@
-# Treino EM · V8
+# Simplício Personal · V8
 
 ## Conferir a prévia
 

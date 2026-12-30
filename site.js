@@ -392,7 +392,7 @@
       const img = $('img', dialog);
       img.width = source?.naturalWidth || (trigger.classList.contains('comparison-v6') ? 720 : 1124);
       img.height = source?.naturalHeight || (trigger.classList.contains('comparison-v6') ? 1280 : 1405);
-      img.alt = source?.alt || 'Publicação original de antes e depois de uma aluna do Treino EM';
+      img.alt = source?.alt || 'Publicação original de antes e depois de uma aluna da Simplício Personal';
       img.src = source?.src || trigger.getAttribute('href') || 'media/resultado.webp';
     }
     dialog.showModal();
